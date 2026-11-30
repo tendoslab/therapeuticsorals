@@ -28,7 +28,7 @@
   // Where each case came from (matches the `years` field on every case), newest first;
   // sources with no date follow, then cases written for topics the exam guidelines list, your own case report and your classmates' (Emma, Jenn, Nat).
   const SOURCES = [
-    { id: '2026', label: '2026 orals (Monday recalls)', short: '2026' },
+    { id: '2026', label: '2026 orals (candidates’ recalls, Mon–Thu)', short: '2026' },
     { id: 'Mock 2026', label: '2026 YO mock orals (study session)', short: '2026 YO mock' },
     { id: '2025', label: '2025 orals', short: '2025' },
     { id: 'Mock 2025', label: '2025 YO mock orals', short: '2025 YO mock' },
