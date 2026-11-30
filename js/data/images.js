@@ -1315,6 +1315,24 @@ window.CASE_IMAGES = {
    "credit": "2014–2020 past exam notes (Past Papers/Past Exams 2014-2020/Untitled 15.pdf), p. 6 (pseudoexfoliation notes)"
   }
  ],
+ "r2026-marginal-bleph": [
+  {
+   "src": "img/cases/2026-orals-(updated)-013-000.jpg",
+   "w": 320,
+   "h": 320,
+   "caption": "Anterior eye photo",
+   "credit": "2026 orals recall (Past Papers/2026 Orals (updated).pdf), p. 13 (Monday 3:20, “this photo”)"
+  }
+ ],
+ "r2026-thu-aau-rural": [
+  {
+   "src": "img/cases/2026-orals-(updated)-047-005.jpg",
+   "w": 884,
+   "h": 480,
+   "caption": "Anterior eye photo",
+   "credit": "2026 orals recall (Past Papers/2026 Orals (updated).pdf), p. 47 (Thursday 10:20, “showed this image”)"
+  }
+ ],
  "homonymous": [
   {
    "src": "img/cases/field-homonymous.png",

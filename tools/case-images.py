@@ -24,6 +24,7 @@ CS22 = '2022 case studies / YO MOTHs (Past Papers/All_the_case_studies_22.pdf), 
 R23 = '2023 orals recall (Past Papers/2023%20Thera%20Orals%20Qs.pdf), p. {}'
 R25 = '2025 orals recall (Past Papers/THERA-ORALS-2025.pdf), p. {}'
 YO25 = '2025 YO mock orals (Past Papers/YO Mock Orals 2025.pdf), p. 3'
+R26 = '2026 orals recall (Past Papers/2026 Orals (updated).pdf), p. {}'
 YO26 = '2026 YO study session (Past Papers/YO 2026 Session_compressed.pdf), p. {}'
 PE = '2014–2020 past exam notes (Past Papers/Past Exams 2014-2020/Untitled {}.pdf), p. {}'
 ADDED = 'Photo added to the repo (images/{}), not from the exam sources'
@@ -225,6 +226,9 @@ M = {
   'r2023-preseptal': [(r23('009-000'), None, 'Photo of the child', R23.format(9) + ' (preseptal cellulitis, “sth like this”)', None)],
   'r2023-pds': [(r23('029-005'), None, 'Slit lamp photo of the iris', R23.format(29) + ' (PDS: “very similar to this except had the optic section running thru the pupil”)', None)],
   'r2023-aau': [(r23('041-007'), None, 'Slit lamp photo of the endothelium', R23.format(41) + ' (acute anterior uveitis, keratic precipitates)', None)],
+  # ---- 2026 orals recall (recalls-2026.js)
+  'r2026-marginal-bleph': [(pdf('2026_Orals_(updated)-013-000'), None, 'Anterior eye photo', R26.format(13) + ' (Monday 3:20, “this photo”)', None)],
+  'r2026-thu-aau-rural': [(pdf('2026_Orals_(updated)-047-005'), None, 'Anterior eye photo', R26.format(47) + ' (Thursday 10:20, “showed this image”)', None)],
   # ---- 2014–2020 past exam notes
   'r2020-goldmann-chiasm': [(pe(14, '004-006'), None, 'Goldmann field, both eyes', PE.format(14, 4) + ' (field notes; the 2020 candidate said theirs “looked kinda like this”)', None)],
   'r2014-mk-sterile-dual': [(pe(11, '009-005'), None, 'Anterior eye photo', PE.format(11, 9) + ' (contact lens bacterial keratitis notes)', None)],
